@@ -697,40 +697,54 @@
     }
   },
   {
-    "slug": "sun-liuziyue",
-    "name": "Sun Liuziyue",
-    "role": "Master Student",
-    "section": "Master Students",
+    "slug": "antoine-voslamber",
+    "name": "Antoine Voslamber",
+    "role": "Ph.D. Candidate",
+    "section": "PhD Students",
     "profileTier": "page",
     "publicationAuthorNames": [
-      "Sun Liuziyue",
-      "Liuziyue Sun"
+      "Antoine Voslamber",
+      "A Voslamber"
     ],
-    "bio": "Master's thesis on predicting LNP formulations; bioinformatics and machine learning.",
-    "biography": "My name is Sun. I studied Biomedicine at Fudan University in Shanghai for my bachelor's. Now I am doing my master's in Biology at LMU, shifting more toward the interdisciplinary area of bioinformatics, machine learning, and human health.\n\nI joined the Ertürk Lab for my master's thesis, which is focused on the prediction task of different LNP formulations.",
-    "researchInterests": "Bioinformatics, machine learning, human health, and LNP formulation prediction.",
+    "bio": "Immuno-Oncologist interested in targeted delivery and immune cell engineering.",
+    "biography": "My name is Antoine, and I completed my Bachelor's degree in Molecular and Cellular Biology and Genetics at the University of Bordeaux. In 2024, I moved to Paris, where I pursued a Master's degree in Immunology at Sorbonne University, including an exchange semester at the University of São Paulo in Brazil, where I started working on immuno-oncology. I then completed my Master's thesis at the Institut Pasteur, where my research focused on the development of novel mRNA-based cancer immunotherapies delivered locally into tumors using lipid nanoparticles, to enhance immune cell infiltration.\n\nIn October 2026, I joined the Nanotech team of the Ertürk Lab as a PhD student, where my research focuses on developing novel approaches leveraging lipid nanoparticles and other delivery vectors for in vivo immune cell engineering against cancer.\n\nOutside the lab, I enjoy playing the drums and performing concerts on stage, exploring new recipes from different cultures and hiking as well as skiing in the mountains.",
+    "researchInterests": "Immunology, oncology, gene engineering, neuro-immunology, and targeted delivery.",
     "education": [
       {
-        "period": "Present",
-        "description": "M.Sc. Biology, LMU Munich, Munich, Germany"
+        "period": "2024–2026",
+        "description": "M.Sc. Immunotherapy and Systems Immunology, Sorbonne University, Paris, France"
       },
       {
-        "period": "Bachelor's",
-        "description": "B.Sc. Biomedicine, Fudan University, Shanghai, China"
+        "period": "2021–2024",
+        "description": "B.Sc. Life Sciences, University of Bordeaux, Bordeaux, France"
       }
     ],
     "career": [
       {
-        "period": "Present",
-        "description": "Master's thesis, Ertürk Lab, Institute for Intelligent Biotechnologies (iBIO), Helmholtz Munich"
+        "period": "10/2026–present",
+        "description": "Doctoral Researcher, Ertürk Lab, Institute for Intelligent Biotechnologies (iBIO), Helmholtz Munich, Munich, Germany"
+      },
+      {
+        "period": "02/2026–07/2026",
+        "description": "Master's Thesis Intern, Guermonprez Lab, Institut Pasteur, Paris, France"
+      },
+      {
+        "period": "03/2025–07/2025",
+        "description": "Master's Intern, C2PO ICESP, São Paulo, Brazil"
+      },
+      {
+        "period": "06/2024",
+        "description": "Undergraduate Intern, Cota Lab, Neurocentre Magendie, Bordeaux, France"
+      },
+      {
+        "period": "06/2023",
+        "description": "Undergraduate Intern, Couffinhal Lab, Bordeaux, France"
       }
     ],
-    "photo": "/images/team/sun-liuziyue.png",
-    "photoPosition": "center 28%",
+    "photo": "/images/team/antoine-voslamber.png",
     "links": {
-      "email": "liuziyue.sun@campus.lmu.de",
-      "github": "https://github.com/SaoirseSunLzy",
-      "orcid": "https://orcid.org/0009-0009-8242-0685"
+      "email": "antoine.voslamber@helmholtz-munich.de",
+      "linkedin": "https://www.linkedin.com/in/antoine-voslamber-b3174b231"
     }
   }
 ]

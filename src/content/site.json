@@ -968,6 +968,14 @@
   ],
   "alumni": [
     {
+      "name": "Sun Liuziyue",
+      "role": "Master's Student",
+      "startYear": 2026,
+      "startMonth": 4,
+      "endYear": 2026,
+      "endMonth": 10
+    },
+    {
       "name": "David-Paul Minde",
       "title": "Dr.",
       "role": "Staff Scientist",
@@ -1315,7 +1323,7 @@
     {
       "name": "Suheda Erener",
       "title": "Dr.",
-      "role": "Research Associate",
+      "role": "Science Manager",
       "linkedin": "https://www.linkedin.com/in/suheda-erener-phd"
     },
     {
