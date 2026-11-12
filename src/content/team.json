@@ -641,7 +641,7 @@
     "biography": "I'm a mass spectrometry and proteomics enthusiast, moving between academic research and industry, and between fundamental method development and translating ideas into things people can actually use. At the institute, I'm responsible for proteomics operations and development.\n\nThese days I'm especially curious about how AI is moving into this space and quietly changing the whole field — from how data gets generated to what we can actually learn from it. It's great to be working at that intersection.",
     "researchInterests": "Mass spectrometry, proteomics, and AI.",
     "photo": "/images/team/kuan-ting-pan.jpg",
-    "photoPosition": "center 22%",
+    "photoPosition": "center top",
     "links": {
       "email": "kuan-ting.pan@helmholtz-munich.de",
       "orcid": "https://orcid.org/0000-0001-6974-5324"
