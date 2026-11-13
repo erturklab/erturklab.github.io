@@ -90,7 +90,7 @@
       }
     ],
     "photo": "/images/team/markus-erturk.jpg",
-    "photoPosition": "center 35%",
+    "photoPosition": "center 42%",
     "links": {
       "email": "markus.elsner@helmholtz-munich.de",
       "linkedin": "https://www.linkedin.com/in/markus-elsner-16083011/",
@@ -114,7 +114,7 @@
     "biography": "I studied Biochemistry in Paris at Pierre & Marie Curie University, where I received a master's degree in Neurosciences. I completed an industrial Ph.D. in Pharmacology on drug development for traumatic brain injury.\n\nAs a postdoc, I joined the Max Planck Institute of Neurobiology Munich and DZNE in Bonn, where I uncovered the relevance of manipulating the cytoskeleton to promote axonal regeneration after spinal cord injury and contributed with Ali Ertürk to the development of tissue clearing and imaging by light-sheet microscopy. I moved to the Institute for Stroke and Dementia Research to investigate neuronal network remodeling after stroke.\n\nI am fond of not only science but also social anthropology, philosophizing on the meaning of life over a glass of wine, and French cooking and baking for others.",
     "researchInterests": "Axonal regeneration, tissue clearing, light-sheet microscopy, stroke, and neuronal network remodeling.",
     "photo": "/images/team/farida.png",
-    "photoPosition": "center 22%"
+    "photoPosition": "center 16%"
   },
   {
     "slug": "thomas-schubert",
@@ -178,6 +178,7 @@
     "biography": "My name is Philip, and I studied Neuroscience and Molecular Biology in the beautiful city of Heidelberg, where I became fascinated with brain function and structure. Therefore, I moved to Leipzig University for my PhD and PostDoc to work on auditory lateralization and human white matter structure. During that time, I was introduced to DISCO clearing, light sheet microscopy, and learned how to handle and analyze huge datasets efficiently – which is also what I do as a staff scientist here.\n\nOther than science, I have a passion for music concerts and love to do outdoor sports like rope climbing and kitesurfing.",
     "researchInterests": "DISCO tissue clearing, light-sheet microscopy, white matter structure, and terabyte-scale imaging data analysis.",
     "photo": "/images/team/dsc-7550.jpg",
+    "photoPosition": "center 4%",
     "links": {
       "email": "philip.ruthig@helmholtz-munich.de",
       "linkedin": "https://www.linkedin.com/in/philip-ruthig/",
@@ -391,6 +392,7 @@
     "biography": "I studied biology for my bachelor at LMU Munich and joined as a student assistant. I'm self-taught in virtual reality visualization and analysis during my time at the Ertürk Lab. Starting my master program in life science in 2026.\n\nMy responsibilities in the lab are visualization, analysis and creation of ground truth data for our 3D data sets in virtual reality. I'm involved in most imaging projects and train/supervise students for our VR work.",
     "researchInterests": "Virtual Reality, biomedical 3D imaging data visualization and analysis, neuroscience, machine learning / AI.",
     "photo": "/images/team/luciano.jpg",
+    "photoPosition": "center 4%",
     "links": {
       "email": "lucianojan.hoeher@helmholtz-munich.de",
       "linkedin": "https://www.linkedin.com/in/luciano-hoeher-223b1041b",
@@ -448,7 +450,9 @@
     "section": "Technical Assistants",
     "profileTier": "card",
     "publicationAuthorNames": [],
-    "bio": "Technical Assistant at iBIO, Helmholtz Munich."
+    "bio": "Technical Assistant at iBIO, Helmholtz Munich.",
+    "photo": "/images/team/angelo-de-sousa-carrapeiro.jpg",
+    "photoPosition": "center 44%"
   },
   {
     "slug": "elaine-niemann",
@@ -495,35 +499,6 @@
     "bio": "Project coordination and communications.",
     "biography": "Hi, my name is Stefanie. After obtaining my Bachelor's degree in Business Communications, I started working in various companies across Europe to gain professional experience while exploring new places and cultures. I joined the Ertürk Lab in January 2022 because I wanted to be part of a team that strives for a better future.\n\nWhen I'm not working, I'm a writer and a huge book nerd. I also enjoy baking and working out (just so I can eat more sweets)!",
     "photo": "/images/team/stefanie-reitinger.jpg"
-  },
-  {
-    "slug": "gozde-unver",
-    "name": "Gözde Ünver",
-    "role": "AI Scientist",
-    "section": "Scientist",
-    "profileTier": "page",
-    "publicationAuthorNames": [],
-    "bio": "AI Scientist at iBIO. Working on 3D virtual H&E generation from 3D light-sheet microscopy images.",
-    "biography": "I joined the Ertürk Lab in March 2026 as an AI Scientist. My work focuses on 3D virtual H&E generation from 3D light-sheet microscopy images.\n\nI completed my M.Sc. in Informatics at TUM and my B.Sc. in Computer Engineering at Boğaziçi University.",
-    "links": {
-      "email": "goezde.uenver@helmholtz-munich.de",
-      "linkedin": "https://www.linkedin.com/in/g%C3%B6zde-%C3%BCnver-b45108162/",
-      "github": "https://github.com/GozdeUnver",
-      "googleScholar": "https://scholar.google.com/citations?user=uyfiJQQAAAAJ&hl=en",
-      "orcid": "https://orcid.org/0009-0000-5219-8926"
-    },
-    "researchInterests": "3D virtual H&E generation from light-sheet microscopy images, machine learning, and biomedical imaging.",
-    "education": [
-      {
-        "period": "2022–2025",
-        "description": "M.Sc. Informatics, Technical University of Munich (TUM), Munich, Germany"
-      },
-      {
-        "period": "2018–2022",
-        "description": "B.Sc. Computer Engineering, Boğaziçi University, Istanbul, Turkey"
-      }
-    ],
-    "photo": "/images/team/gozde-unver.jpg"
   },
   {
     "slug": "ahmet-sarigun",
@@ -667,7 +642,8 @@
       "twitter": "https://x.com/DaniBeckman",
       "bluesky": "https://bsky.app/profile/daniellebeckman.bsky.social"
     },
-    "photo": "/images/team/danielle-beckman.webp"
+    "photo": "/images/team/danielle-beckman.webp",
+    "photoPosition": "center 10%"
   },
   {
     "slug": "emirhan-yagmur",
