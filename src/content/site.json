@@ -968,6 +968,27 @@
   ],
   "alumni": [
     {
+      "name": "Thomas Schubert",
+      "title": "Dr.",
+      "role": "Head of Operations in Biotechnologies",
+      "endYear": 2026
+    },
+    {
+      "name": "Doris Kaltenecker",
+      "title": "Dr.",
+      "role": "Postdoc",
+      "endYear": 2026,
+      "linkedin": "https://www.linkedin.com/in/doris-kaltenecker-3569b5134/"
+    },
+    {
+      "name": "Louis Kümmerle",
+      "title": "Dr.",
+      "role": "Postdoc",
+      "startYear": 2020,
+      "startMonth": 1,
+      "endYear": 2026
+    },
+    {
       "name": "Sun Liuziyue",
       "role": "Master's Student",
       "startYear": 2026,

@@ -117,18 +117,6 @@
     "photoPosition": "center 16%"
   },
   {
-    "slug": "thomas-schubert",
-    "name": "Thomas Schubert",
-    "role": "Head of Operations in Biotechnologies",
-    "section": "Operations & Administration",
-    "profileTier": "page",
-    "publicationAuthorNames": [],
-    "bio": "Translates innovative biotechnologies into real-world applications at iBIO.",
-    "biography": "I obtained my PhD in Biochemistry from the University of Regensburg, where I studied how snoRNAs influence chromatin accessibility and developed a strong interest in biophysics. Alongside a short postdoc, I completed a business degree (Betriebswirt IWW), which helped bridge my scientific and entrepreneurial interests.\n\nI was part of the founding team of 2bind GmbH, where I served as CEO for 12 years, driving the company's growth at the interface of biophysics and drug discovery. I have now joined iBIO as Head of Operations in Biotechnology, focusing on translating innovative technologies into real-world applications.\n\nOutside of work, I enjoy escape rooms, cooking, spending time with friends, and challenging myself on the rowing machine.",
-    "photo": "/images/team/thomas-schubert.jpg",
-    "title": "Dr."
-  },
-  {
     "slug": "harsharan-bhatia",
     "title": "Dr.",
     "name": "Harsharan S. Bhatia",
@@ -190,29 +178,6 @@
     }
   },
   {
-    "slug": "doris-kaltenecker",
-    "title": "Dr.",
-    "name": "Doris Kaltenecker",
-    "role": "Postdoc",
-    "section": "Postdocs",
-    "profileTier": "page",
-    "publicationAuthorNames": [
-      "Doris Kaltenecker"
-    ],
-    "bio": "Molecular biologist studying systemic metabolic diseases.",
-    "biography": "I studied molecular biotechnology in Vienna and completed my Ph.D. at the Medical University of Vienna, investigating how JAK-STAT signaling regulates adipose tissue and liver metabolism.\n\nMy work focuses on cancer-associated weight loss and obesity, tissue clearing, light-sheet microscopy, and AI-based image analysis to study disease across organs and the whole body.\n\nOutside the lab, I enjoy traveling, exploring nature, practicing pilates and chasing sunsets wherever I go.",
-    "researchInterests": "Whole-body imaging, deep learning for organ mapping, MouseMapper, and metabolic biology.",
-    "photo": "/images/team/doris.png",
-    "links": {
-      "email": "doris.kaltenecker@helmholtz-munich.de",
-      "linkedin": "https://www.linkedin.com/in/doris-kaltenecker-3569b5134/",
-      "googleScholar": "https://scholar.google.com/citations?user=PUvyZLUAAAAJ&hl=en",
-      "orcid": "https://orcid.org/0000-0002-4110-1006",
-      "twitter": "https://x.com/Dorie00",
-      "bluesky": "https://bsky.app/profile/dorie00.bsky.social"
-    }
-  },
-  {
     "slug": "jennifer-modamio",
     "title": "Dr.",
     "name": "Jennifer Modamio",
@@ -248,24 +213,6 @@
       "linkedin": "https://www.linkedin.com/in/mihail-todorov-17baa238b",
       "googleScholar": "https://scholar.google.de/citations?hl=de&user=CAR3A2MAAAAJ",
       "twitter": "https://x.com/MihailMuc"
-    }
-  },
-  {
-    "slug": "louis-kuemmerle",
-    "title": "Dr.",
-    "name": "Louis Kümmerle",
-    "role": "Postdoc",
-    "section": "Postdocs",
-    "profileTier": "page",
-    "publicationAuthorNames": [
-      "Louis B. Kuemmerle"
-    ],
-    "bio": "Machine learning on single-cell and spatial transcriptomics.",
-    "biography": "I grew up in a small village close to Heilbronn, Germany. I obtained a B.Sc. in Biochemistry and a B.Sc. in Physics from the University of Würzburg, then moved to Tübingen for an M.Sc. in Neural Information Processing at the Graduate Training Center for Neuroscience.\n\nIn January 2020 I started my Ph.D. in the Ertürk Lab and Theis Lab. My work focuses on developing and applying machine learning methods on single-cell transcriptomics and spatial transcriptomics.\n\nIn my spare time I like playing the guitar and doing sports like running and badminton.",
-    "researchInterests": "Machine learning, single-cell transcriptomics, and spatial transcriptomics.",
-    "photo": "/images/team/louis-kuemmerle.jpg",
-    "links": {
-      "googleScholar": "https://scholar.google.com/citations?user=jnIxHeAAAAAJ"
     }
   },
   {

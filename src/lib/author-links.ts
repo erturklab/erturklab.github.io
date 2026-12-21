@@ -57,8 +57,6 @@ const EXPLICIT_AUTHOR_ALIASES: Record<string, string> = {
   "harsharan s bhatia": "harsharan-bhatia",
   "mihail ivilinov todorov": "mihail-todorov",
   "mihail todorov": "mihail-todorov",
-  "louis b kuemmerle": "louis-kuemmerle",
-  "louis kuemmerle": "louis-kuemmerle",
   "laurent h a simons": "laurent-simons",
   "laurent h.a. simons": "laurent-simons",
   "laurent simons": "laurent-simons",
