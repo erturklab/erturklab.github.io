@@ -968,25 +968,32 @@
   ],
   "alumni": [
     {
-      "name": "Thomas Schubert",
-      "title": "Dr.",
-      "role": "Head of Operations in Biotechnologies",
-      "endYear": 2026
-    },
-    {
       "name": "Doris Kaltenecker",
       "title": "Dr.",
       "role": "Postdoc",
+      "startYear": 2018,
+      "startMonth": 2,
       "endYear": 2026,
+      "endMonth": 12,
       "linkedin": "https://www.linkedin.com/in/doris-kaltenecker-3569b5134/"
     },
     {
       "name": "Louis Kümmerle",
       "title": "Dr.",
-      "role": "Postdoc",
+      "role": "PhD Student & Postdoc",
       "startYear": 2020,
       "startMonth": 1,
-      "endYear": 2026
+      "endYear": 2026,
+      "endMonth": 12
+    },
+    {
+      "name": "Gözde Ünver",
+      "role": "AI Scientist",
+      "startYear": 2026,
+      "startMonth": 3,
+      "endYear": 2026,
+      "endMonth": 10,
+      "linkedin": "https://www.linkedin.com/in/g%C3%B6zde-%C3%BCnver-b45108162/"
     },
     {
       "name": "Sun Liuziyue",
@@ -997,13 +1004,13 @@
       "endMonth": 10
     },
     {
-      "name": "Gözde Ünver",
-      "role": "AI Scientist",
-      "startYear": 2026,
-      "startMonth": 3,
+      "name": "Thomas Schubert",
+      "title": "Dr.",
+      "role": "Head of Operations in Biotechnologies",
+      "startYear": 2025,
+      "startMonth": 10,
       "endYear": 2026,
-      "endMonth": 10,
-      "linkedin": "https://www.linkedin.com/in/g%C3%B6zde-%C3%BCnver-b45108162/"
+      "endMonth": 9
     },
     {
       "name": "David-Paul Minde",
