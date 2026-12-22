@@ -329,7 +329,7 @@
     "slug": "luciano-hoeher",
     "name": "Luciano Höher",
     "role": "Virtual Reality Expert",
-    "section": "Staff Scientists",
+    "section": "Interns",
     "profileTier": "page",
     "publicationAuthorNames": [
       "Luciano Hoeher",
@@ -671,5 +671,14 @@
       "email": "antoine.voslamber@helmholtz-munich.de",
       "linkedin": "https://www.linkedin.com/in/antoine-voslamber-b3174b231"
     }
+  },
+  {
+    "slug": "rodrigo-torrillas-de-la-cal",
+    "name": "Rodrigo Torrillas de la Cal",
+    "role": "Intern",
+    "section": "Interns",
+    "profileTier": "card",
+    "publicationAuthorNames": [],
+    "bio": "Intern at iBIO, Helmholtz Munich."
   }
 ]

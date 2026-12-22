@@ -19,6 +19,7 @@ const sectionOrder = [
   "PhD Students",
   "Scientist",
   "Master Students",
+  "Interns",
 ] as const;
 
 function TeamAvatar({
